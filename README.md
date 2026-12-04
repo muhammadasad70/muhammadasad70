@@ -254,7 +254,7 @@ A dedicated repository exploring Go's concurrency model through practical implem
 
 <p align="left">
   <a href="https://go.dev/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" width="40" height="40"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gin/gin-original-wordmark.svg" alt="Go" width="40" height="40"/>
   </a>
 
   <a href="https://gin-gonic.com/" target="_blank">
@@ -292,8 +292,3 @@ A dedicated repository exploring Go's concurrency model through practical implem
 
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadasad70&theme=github-compact&hide_border=true" alt="Muhammad Asad's GitHub Contribution Graph" />
-</p>
